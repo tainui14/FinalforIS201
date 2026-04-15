@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ME!</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(180deg, #f6f8ff 0%, #e8efff 100%);
+            color: #1f2937;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 24px;
+            line-height: 1.6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #f6f8ff 0%, #e8efff 100%);
+        }
+
+        .page-wrapper {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.94);
+            border-radius: 32px;
+            padding: 32px 32px 40px;
+            box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+        }
+
+        body a {
+            color: #1d4ed8;
+            text-decoration: none;
+        }
+
+        body a:hover,
+        body a:focus {
+            text-decoration: underline;
+        }
+
+        #top,
+        body nav a {
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: inline-flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .nav-links a {
+            padding: 0.5rem 0.75rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 999px;
+            border: 1px solid rgba(30, 64, 175, 0.15);
+        }
+
+        h1 {
+            margin-top: 0.75rem;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: #12263f;
+        }
+
+        img {
+            display: block;
+            max-width: 220px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 1rem;
+            border-radius: 24px;
+            border: 2px solid rgba(29, 78, 216, 0.25);
+            box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+        }
+
+        p,
+        li {
+            color: #334155;
+        }
+
+        ol,
+        ul {
+            padding-left: 1.35rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        ol {
+            counter-reset: resume-section;
+        }
+
+        ol > li {
+            counter-increment: resume-section;
+            margin-bottom: 1rem;
+            padding: 1rem 1rem 1rem 1.1rem;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            border-radius: 18px;
+        }
+
+        ol > li::before {
+            content: counter(resume-section) '.';
+            font-weight: 700;
+            color: #2563eb;
+            margin-right: 0.75rem;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-top: 0.5rem;
+        }
+
+        .section-links {
+            display: grid;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .section-links a {
+            display: inline-block;
+            padding: 0.55rem 0.75rem;
+            background: #eff6ff;
+            border-radius: 999px;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+        }
+
+        .section-links a:hover {
+            background: #dbeafe;
+        }
+
+        .top-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.45rem 0.7rem;
+            background: #ffffff;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+        }
+
+        p {
+            margin: 0.85rem 0 0.85rem;
+        }
+
+        h1 {
+            margin-bottom: 0.5rem;
+        }
+
+        .image-gallery {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+
+        .image-gallery img {
+            flex: 0 0 auto;
+            width: auto;
+            max-width: 200px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            margin: 1rem 0;
+            border-radius: 18px;
+            box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 18px;
+        }
+    </style>
+</head>
+<body>
+    <main class="page-wrapper">
+        <div class="nav-links">
+            <a href="../index.html" id="top">home</a>
+            <a href="resume.html">resume</a>
+            <a href="#">about me</a>
+            <a href="compliments.html">compliments</a>
+        </div>
+
+        <h1>About Me</h1>
+        <p>Hi there! My name is Tai White and I am a student at BYU. I am currently pursuing a degree in Computer Science and I am passionate about technology and programming. In my free time, I enjoy playing basketball, I played at a junior college in Washington state called Pierce College. My favorite player is LeBron James. Overall, I am a friendly and outgoing person who loves to learn new things and meet new people!</p>
+
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/-9lP95Qo-I0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div class="image-gallery">
+            <img src="../images/2717683-lebron-james.webp" alt="LeBron James">
+            <img src="../images/lebron-james.jpg" alt="LeBron James">
+        </div>
+
+        <ol>
+            <li>Physical appearance
+                <ul>
+                    <li>I am 6'8" tall</li>
+                    <li>I have brown hair and brown eyes</li>
+                    <li>I have a muscular build</li>
+                </ul>
+            </li>
+            <li>Personality
+                <ul>
+                    <li>I am outgoing and friendly</li>
+                    <li>I am passionate about technology and programming</li>
+                    <li>I am a big fan of music and concerts</li>
+                </ul>
+            </li>
+            <li>Character
+                <ul>
+                    <li>I am a hard worker and dedicated student</li>
+                    <li>I am always willing to help others and collaborate on projects</li>
+                    <li>I am a team player and enjoy working with others to achieve common goals</li>
+                </ul>
+                <a href="#top">back to top</a>
+            </li>
+        </ol>
+    </main>
+</body>
+</html>

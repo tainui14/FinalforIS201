@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Site</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(180deg, #f6f8ff 0%, #e8efff 100%);
+            color: #1f2937;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 24px;
+            line-height: 1.6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #f6f8ff 0%, #e8efff 100%);
+        }
+
+        .page-wrapper {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.94);
+            border-radius: 32px;
+            padding: 32px 32px 40px;
+            box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+        }
+
+        body a {
+            color: #1d4ed8;
+            text-decoration: none;
+        }
+
+        body a:hover,
+        body a:focus {
+            text-decoration: underline;
+        }
+
+        #top,
+        body nav a {
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: inline-flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .nav-links a {
+            padding: 0.5rem 0.75rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 999px;
+            border: 1px solid rgba(30, 64, 175, 0.15);
+        }
+
+        h1 {
+            margin-top: 0.75rem;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: #12263f;
+            text-align: center;
+        }
+
+        .subheading {
+            display: block;
+            font-size: 1.25rem;
+            color: #64748b;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        p {
+            margin: 0.85rem 0;
+            color: #334155;
+            text-align: center;
+        }
+
+        .cta-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .cta-links a {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: #eff6ff;
+            border-radius: 999px;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            font-weight: 600;
+        }
+
+        .cta-links a:hover {
+            background: #dbeafe;
+        }
+
+        footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(148, 163, 184, 0.24);
+            text-align: center;
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: #e2e8f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+        }
+
+        .social-links a:hover {
+            background: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+    <main class="page-wrapper">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="html/Aboutme.html">About Me</a>
+            <a href="html/resume.html">Resume</a>
+            <a href="html/compliments.html">Compliments</a>
+        </div>
+
+        <h1>Welcome to My Site</h1>
+        <span class="subheading">A place to learn about me and my work.</span>
+
+        <p>Hi, I'm Tai White, a Computer Science student at BYU. This site showcases my resume, about me page, and more. Feel free to explore!</p>
+
+        <div class='tableauPlaceholder' id='viz1776295860794' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Tr&#47;Trump_Holdings_network_graph&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Trump_Holdings_network_graph&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Tr&#47;Trump_Holdings_network_graph&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776295860794');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+
+        <div class="cta-links">
+            <a href="html/resume.html">View My Resume</a>
+            <a href="html/Aboutme.html">Learn About Me</a>
+        </div>
+
+        <footer>
+            <div>Copyright &copy; Tai White 2026</div>
+        </footer>
+    </main>
+</body>
+</html>
